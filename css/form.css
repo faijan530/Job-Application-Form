@@ -1,0 +1,13 @@
+body { display: flex; flex-direction: column; min-height:100vh; }
+
+.form-container {
+  max-width: 600px;
+  background-color: var(--background);
+  margin: 3rem auto;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+}
+@media (max-width: 600px) {
+  .form-container { margin:1rem; padding:1.5rem; }
+}

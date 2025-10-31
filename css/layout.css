@@ -1,0 +1,18 @@
+/* Full-page centered layout */
+.thankyou-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f3e7e9, #e3eeff);
+  font-family: 'Poppins', sans-serif;
+}
+/* Footer Styling */
+/* Footer Styling */
+.site-footer {
+  background: #1e1e1e;  /* change color here */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
